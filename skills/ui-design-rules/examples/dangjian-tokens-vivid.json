@@ -1,0 +1,108 @@
+{
+  "$comment": "三层 Token 示例（党建门类 · 提亮档）。用于投影/展厅嫌庄重档发暗时；一页只用一档，不混排。",
+  "primitive": {
+    "red": { "700": "#A3111F", "600": "#C8102E", "500": "#D8353F", "100": "#FBE9EA" },
+    "gold": { "500": "#C9A46A", "200": "#F4D9B4" },
+    "neutral": {
+      "0": "#FFFFFF",
+      "50": "#F7F5F1",
+      "100": "#EFE9E1",
+      "500": "#8A8A8A",
+      "700": "#5A5A5A",
+      "900": "#1F1F1F"
+    },
+    "space": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "6": "24px", "8": "32px" },
+    "fontSize": { "xs": "12px", "sm": "14px", "md": "16px", "lg": "20px", "xl": "24px", "2xl": "28px" },
+    "radius": { "sm": "4px", "md": "8px", "lg": "12px" },
+    "fontFamily": {
+      "serif": "Source Han Serif SC, Songti SC, serif",
+      "sans": "Source Han Sans SC, Microsoft YaHei, sans-serif"
+    }
+  },
+  "semantic": {
+    "bg": {
+      "page": "#FFFFFF",
+      "surface": "#F7F5F1",
+      "surface-hover": "#EFE9E1",
+      "brand": "#C8102E",
+      "brand-deep": "#A3111F"
+    },
+    "text": {
+      "primary": "#1F1F1F",
+      "secondary": "#5A5A5A",
+      "disabled": "#8A8A8A",
+      "on-brand": "#FFFFFF",
+      "on-brand-muted": "#F4D9B4",
+      "danger": "#8C1D18",
+      "link": "#1F4D7A"
+    },
+    "border": {
+      "default": "#E3DCD3",
+      "strong": "#8A8A8A",
+      "focus-visible": "#1F4D7A",
+      "brand": "#C8102E"
+    },
+    "accent": {
+      "gold": "#C9A46A",
+      "gold-text": "#F4D9B4"
+    },
+    "status": {
+      "success": "#2E6B4F",
+      "warning": "#8A5A12",
+      "danger": "#8C1D18"
+    },
+    "state": {
+      "hover": "#F0E9E3",
+      "pressed": "#E6DCD4",
+      "focus-visible": "#1F4D7A"
+    }
+  },
+  "component": {
+    "button": {
+      "primary-bg": "{semantic.bg.brand}",
+      "primary-bg-hover": "{semantic.bg.brand-deep}",
+      "primary-text": "{semantic.text.on-brand}",
+      "padding-x": "{primitive.space.4}",
+      "padding-y": "{primitive.space.2}",
+      "min-height": "44px",
+      "radius": "{primitive.radius.md}",
+      "focus-ring": "{semantic.border.focus-visible}"
+    },
+    "input": {
+      "bg": "{semantic.bg.page}",
+      "border": "{semantic.border.default}",
+      "border-focus": "{semantic.border.focus-visible}",
+      "text": "{semantic.text.primary}",
+      "placeholder": "{semantic.text.disabled}",
+      "min-height": "44px"
+    },
+    "card": {
+      "bg": "{semantic.bg.surface}",
+      "border": "{semantic.border.default}",
+      "radius": "{primitive.radius.lg}",
+      "gap": "{primitive.space.4}",
+      "shadow": "none"
+    },
+    "table": {
+      "header-bg": "{semantic.bg.brand}",
+      "header-text": "{semantic.text.on-brand}",
+      "row-divider": "{semantic.border.default}",
+      "text": "{semantic.text.primary}"
+    },
+    "statusTag": {
+      "verified": "{semantic.status.success}",
+      "pending": "{semantic.status.warning}",
+      "missing": "{semantic.status.danger}",
+      "require-icon": true,
+      "require-text": true
+    }
+  },
+  "contrastChecks": [
+    { "fg": "#FFFFFF", "bg": "#C8102E", "min": 4.5, "note": "品牌区块白字（提亮档上限）" },
+    { "fg": "#1F1F1F", "bg": "#FFFFFF", "min": 4.5, "note": "正文/页面底色" },
+    { "fg": "#F4D9B4", "bg": "#A3111F", "min": 4.5, "note": "深底正文级浅金" },
+    { "fg": "#C9A46A", "bg": "#A3111F", "min": 3, "note": "深红底暖金，仅 >=24pt" },
+    { "fg": "#C8102E", "bg": "#FFFFFF", "min": 4.5, "note": "白底红色强调文字" },
+    { "fg": "#FFFFFF", "bg": "#8C1D18", "min": 4.5, "note": "danger 底白字" }
+  ]
+}
